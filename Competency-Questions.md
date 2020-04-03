@@ -30,17 +30,17 @@
 		</tr>
 		<tr>
 			<td scope="col" class="org-left">B</td>
-			<td class="org-left">What are the types of the questions found (scale, multiple-choice…)</td>
+			<td class="org-left">What are the types of the questions found (scale, multiple-choice…)?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>
 		<tr>
 			<td scope="col" class="org-left">C</td>
-			<td class="org-left">What latent variables are related with the one the researcher is interested in</td>
+			<td class="org-left">What are the other latent variables investigated together with the one the researcher is interested in?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>
 		<tr>
 			<td scope="col" class="org-left">D</td>
-			<td class="org-left">What are the observable variables related with the latent variable the researcher is interested in</td>
+			<td class="org-left">What are the observable variables related with the latent variable the researcher is interested in?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>		
 	</tbody>
@@ -108,12 +108,12 @@
 	<tbody>
 		<tr>
 			<td class="org-left">A</td>
-			<td class="org-left">For a multiple-choice question, what is the most answered value</td>
+			<td class="org-left">For a multiple-choice question, what is the most answered value?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>
 		<tr>
 			<td class="org-left">B</td>
-			<td class="org-left">For a scale question, what is the answer average value</td>
+			<td class="org-left">For a scale question, what is the answer average value?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>	
 	</tbody>
@@ -147,17 +147,17 @@
 	<tbody>
 		<tr>
 			<td class="org-left">A</td>
-			<td class="org-left">Is there a prevalence of male or female who gave the same answer to this question</td>
+			<td class="org-left">Is there a prevalence of male or female who gave the same answer to this question?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>
 		<tr>
 			<td class="org-left">B</td>
-			<td class="org-left">What is the age range</td>
+			<td class="org-left">What is the age range?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>
 		<tr>
 			<td class="org-left">C</td>
-			<td class="org-left">What is the region of the people</td>
+			<td class="org-left">What is the region of the people?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>		
 	</tbody>
