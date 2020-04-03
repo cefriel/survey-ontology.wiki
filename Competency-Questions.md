@@ -25,12 +25,12 @@
 	<tbody>
 		<tr>
 			<td scope="col" class="org-left">A</td>
-			<td class="org-left">What is the argument of the surveys found</td>
+			<td class="org-left">What are the surveys addressing a given latent variable?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>
 		<tr>
 			<td scope="col" class="org-left">B</td>
-			<td class="org-left">What are the types of the questions found (scale, multiple-choice…)?</td>
+			<td class="org-left">What are the types of the questions found (scale, multiple-choice…) in a survey?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>
 		<tr>
@@ -40,7 +40,7 @@
 		</tr>
 		<tr>
 			<td scope="col" class="org-left">D</td>
-			<td class="org-left">What are the observable variables related with the latent variable the researcher is interested in?</td>
+			<td class="org-left">What are the questions (or observable variables) related with the latent variable the researcher is interested in?</td>
     		<td class="org-left">&#xa0;</td>
 		</tr>		
 	</tbody>
@@ -49,6 +49,7 @@
 2. Ontology elements
 - LatentVariable
 - ObservableVariable
+- SurveyProcedure
 - Question
 
 <a id="orad9501f2"></a>
