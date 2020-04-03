@@ -52,7 +52,7 @@ A researcher wants to compare the answers to a question from multiple surveys in
 # Finding users
 
 **_Description_**
-A researcher wants to find all the users who gave the same answer to a question.
+A researcher wants to find all the users who gave the same answer to a question studying their socio-demographics.
 
 **_Actors_**
 - Researcher
@@ -61,7 +61,7 @@ A researcher wants to find all the users who gave the same answer to a question.
 **_User Stories_**
 
 1. Survey recipients -
-A researcher wants to know the people who gave the same answer to a particular question in order to include them in the new survey he is working on.
+A researcher wants to know the people who gave the same answer to a particular question in order to study what should be the target of the new survey she is working on.
 
 
 
