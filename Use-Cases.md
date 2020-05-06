@@ -6,7 +6,7 @@
 4. [Finding users](#orgd9501f4)
 
 <a id="orgd9501f1"></a>
-# Survey search based on latent variables
+# UC1 - Survey search based on latent variables
 
 **_Description_**
 A researcher wants to find all the surveys containing questions with a specific latent variable (tag).
@@ -21,7 +21,7 @@ In order to get some inspiration to make a new survey, a researcher is looking f
 
 
 <a id="orgd9501f2"></a>
-# Question relations
+# UC2 - Question relations
 
 **_Description_**
 Find dependency relations of a specific question with the others
@@ -35,7 +35,7 @@ Find dependency relations of a specific question with the others
 Based on the given answers, a researcher wants to find what questions are dependent and what are independent with a specific question he is interested in.
 
 <a id="orgd9501f3"></a>
-# Answers comparison
+# UC3 - Answers comparison
 
 **_Description_**
 Make comparison among different surveys to see if results are similar
@@ -49,7 +49,7 @@ Make comparison among different surveys to see if results are similar
 A researcher wants to compare the answers to a question from multiple surveys in order to find trends.
 
 <a id="orgd9501f4"></a>
-# Finding users
+# UC4 - Finding users
 
 **_Description_**
 A researcher wants to find all the users who gave the same answer to a question studying their socio-demographics.
